@@ -1,0 +1,9 @@
+name: dreaming
+version: 1.0.0
+description: "🌙 Dreaming — Automatic Background Memory Consolidation. Consolidates short-term conversation memories into long-term memory during quiet hours, inspired by biological sleep cycles."
+pip_dependencies: []
+requires_env: []
+hooks:
+  - on_session_end
+  - on_session_switch
+cli: dreaming

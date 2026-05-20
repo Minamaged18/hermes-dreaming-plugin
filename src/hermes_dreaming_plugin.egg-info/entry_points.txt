@@ -1,0 +1,2 @@
+[hermes.plugins]
+dreaming = dreaming:register_cli

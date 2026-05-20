@@ -1,0 +1,12 @@
+README.md
+setup.py
+src/dreaming/__init__.py
+src/dreaming/cli.py
+src/dreaming/config.py
+src/dreaming/engine.py
+src/hermes_dreaming_plugin.egg-info/PKG-INFO
+src/hermes_dreaming_plugin.egg-info/SOURCES.txt
+src/hermes_dreaming_plugin.egg-info/dependency_links.txt
+src/hermes_dreaming_plugin.egg-info/entry_points.txt
+src/hermes_dreaming_plugin.egg-info/top_level.txt
+tests/test_dreaming.py
